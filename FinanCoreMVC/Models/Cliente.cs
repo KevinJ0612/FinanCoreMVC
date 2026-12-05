@@ -8,6 +8,8 @@ namespace FinanCoreMVC.Models
 {
     public class Cliente
     {
+        public int IdCliente { get; set; }
+
         [Required(ErrorMessage = "El DNI es obligatorio.")]
         [RegularExpression(@"^\d{8}$", ErrorMessage = "El DNI debe tener exactamente 8 dígitos numéricos.")]
         [Display(Name = "DNI")]
